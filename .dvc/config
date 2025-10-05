@@ -1,4 +1,6 @@
 [core]
-    remote = storage
+    remote = localstorage
 ['remote "storage"']
-    url = ../gdrive::/1Bgr6WQcfYnaXGmEpntIX5tF-pN1XziP6
+    url = gdrive://1Bgr6WQcfYnaXGmEpntIX5tF-pN1XziP6
+['remote "localstorage"']
+    url = ../../local-dvc-storage
